@@ -17,7 +17,6 @@ public class Personalloan extends LoanImpl {
 		int age = p1.getage();
 		int cibil=p1.getcibilscore();
 		
-		
 		if(salary>=900000&&age<=26&&(cibil>=300&&cibil<=900)) {
 			System.out.println("then basic information is valid!");
 			if(p1.isphonevalid()&& p1.idAndharcard()&&p1.ispancard()) {

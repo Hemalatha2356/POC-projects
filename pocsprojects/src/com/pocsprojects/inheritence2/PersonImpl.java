@@ -22,9 +22,7 @@ public class PersonImpl implements Hospitalmanagement{
 			System.out.println("invalid age!!");
 			return false;
 		}
-		
 	
-		
 	}
 	@Override
 	public boolean phonevalidation() {
